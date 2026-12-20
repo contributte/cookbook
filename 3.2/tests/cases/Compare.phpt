@@ -44,13 +44,10 @@ class CompareTest extends TestCase
 
 		// Access container properties via reflection
 		$aliasesProperty = new ReflectionProperty('Nette\DI\Container', 'aliases');
-		$aliasesProperty->setAccessible(true);
 
 		$tagsProperty = new ReflectionProperty('Nette\DI\Container', 'tags');
-		$tagsProperty->setAccessible(true);
 
 		$wiringProperty = new ReflectionProperty('Nette\DI\Container', 'wiring');
-		$wiringProperty->setAccessible(true);
 
 		$this->assertAliases($aliasesProperty->getValue($container1), $aliasesProperty->getValue($container2));
 		$this->assertTags($tagsProperty->getValue($container1), $tagsProperty->getValue($container2));
