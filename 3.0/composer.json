@@ -13,5 +13,10 @@
     "tests": [
       "tester -s -p php --colors 1 -C tests/cases"
     ]
+  },
+  "config": {
+    "audit": {
+      "block-insecure": false
+    }
   }
 }
